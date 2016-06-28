@@ -1,0 +1,1 @@
+[Appendix E - pg. 93 onwards](http://alsvid.sp.ph.ic.ac.uk/Documents/ClusterOperations/CDDID3-0.pdf)
