@@ -1,1 +1,1 @@
-[Converting python datetime to timestamp and back in UTC still uses local timezone](http://stackoverflow.com/questions/13260863/convert-a-unixtime-to-a-datetime-object-and-back-again-pair-of-time-conversion)
+[Convert a unixtime to a datetime object and back again (pair of time conversion functions that are inverses)](http://stackoverflow.com/questions/13260863/convert-a-unixtime-to-a-datetime-object-and-back-again-pair-of-time-conversion)
